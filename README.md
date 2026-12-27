@@ -12,16 +12,9 @@
 
 <br/>
 
-```yaml
-dossier:
-  engineer:    "Haitam Sekkouri"
-  institution: "École Centrale Casablanca · CPGE PCSI/PSI"
-  location:    "Casablanca, Morocco (33.57° N, 7.59° W)"
-  domains:
-    - "AI Engineering & Grounded LLM Agents (RAG, HITL)"
-    - "Applied Machine Learning & Leak-Free Pipelines"
-    - "Data & AI Consulting (Business Framing -> Prod)"
-```
+<div align="center">
+  <img src="./assets/about-card.svg" alt="Executive Profile — Haitam Sekkouri" width="100%" />
+</div>
 
 <br/>
 
