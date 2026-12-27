@@ -139,7 +139,6 @@
       <h4>Education &amp; Leadership</h4>
       <ul>
         <li><b>École Centrale Casablanca</b> — General Engineering Degree <i>(2025–Present)</i></li>
-        <li><b>CPGE Reda Slaoui, Agadir</b> — PCSI / PSI <i>(2023–2025)</i></li>
         <li><b>Club Centrale Tech</b> — Active Member <i>(Data track)</i></li>
       </ul>
     </td>
