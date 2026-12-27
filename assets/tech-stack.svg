@@ -1,79 +1,80 @@
 <svg width="1200" height="264" viewBox="0 0 1200 264" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="stBg" x1="0" y1="0" x2="1200" y2="264" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090A0D"/>
-      <stop offset="100%" stop-color="#121418"/>
+    <linearGradient id="stSkyBg" x1="0" y1="0" x2="1200" y2="264" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#101D34"/>
+      <stop offset="100%" stop-color="#142542"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="264" rx="14" fill="url(#stBg)" stroke="#262830" stroke-width="1.5"/>
-  <polygon points="36,34 41,29 46,34 41,39" fill="#D9A74A"/>
-  <text x="56" y="38" fill="#D9A74A" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="2.2">PLATE 02 // VERIFIED TECHNICAL SPECIFICATIONS</text>
-  <text x="1165" y="38" fill="#7D7A72" font-family="Consolas, 'Courier New', monospace" font-size="11" text-anchor="end" letter-spacing="1.4">PRODUCTION-TESTED STACK ONLY</text>
-  <line x1="36" y1="52" x2="1165" y2="52" stroke="#25272F" stroke-width="1"/>
+  <rect width="1200" height="264" rx="14" fill="url(#stSkyBg)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <polygon points="36,34 41,29 46,34 41,39" fill="#38BDF8"/>
+  <text x="56" y="38" fill="#7DD3FC" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="2.2">PLATE 02 // VERIFIED TECHNICAL SPECIFICATIONS</text>
+  <text x="1165" y="38" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace" font-size="11" text-anchor="end" letter-spacing="1.4">PRODUCTION-TESTED STACK ONLY</text>
+  <line x1="36" y1="52" x2="1165" y2="52" stroke="#1E3A5F" stroke-width="1"/>
 
   <!-- Column 1 -->
   <g transform="translate(36, 70)">
-    <rect width="268" height="170" rx="10" fill="#13151A" stroke="#282B33"/>
-    <text x="16" y="28" fill="#D9A74A" font-family="Consolas, monospace" font-size="11" font-weight="700">01</text>
-    <text x="38" y="28" fill="#F6F3EC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">LLM &amp; AI Agents</text>
+    <rect width="268" height="170" rx="10" fill="#0F1C33" stroke="#1E3A5F"/>
+    <text x="16" y="28" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">01</text>
+    <text x="38" y="28" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">LLM &amp; AI Agents</text>
     <g font-family="Consolas, monospace" font-size="11">
-      <rect x="16" y="46" width="112" height="24" rx="5" fill="#1F1A10" stroke="#7A5E26"/><text x="72" y="62" fill="#F3C969" text-anchor="middle">Markdown RAG</text>
-      <rect x="136" y="46" width="116" height="24" rx="5" fill="#1F1A10" stroke="#7A5E26"/><text x="194" y="62" fill="#F3C969" text-anchor="middle">Tool Calling</text>
-      <rect x="16" y="78" width="96" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="64" y="94" fill="#E5DFD3" text-anchor="middle">Groq API</text>
-      <rect x="120" y="78" width="132" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="186" y="94" fill="#E5DFD3" text-anchor="middle">Qwen-3 (Local)</text>
-      <rect x="16" y="110" width="144" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="88" y="126" fill="#E5DFD3" text-anchor="middle">Human-in-the-Loop</text>
-      <rect x="168" y="110" width="84" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="210" y="126" fill="#E5DFD3" text-anchor="middle">n8n Hooks</text>
+      <rect x="16" y="46" width="112" height="24" rx="5" fill="#0C2947" stroke="#0EA5E9"/><text x="72" y="62" fill="#BAE6FD" text-anchor="middle">Markdown RAG</text>
+      <rect x="136" y="46" width="116" height="24" rx="5" fill="#0C2947" stroke="#0EA5E9"/><text x="194" y="62" fill="#BAE6FD" text-anchor="middle">Tool Calling</text>
+      <rect x="16" y="78" width="96" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="64" y="94" fill="#E2E8F0" text-anchor="middle">Groq API</text>
+      <rect x="120" y="78" width="132" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="186" y="94" fill="#E2E8F0" text-anchor="middle">Qwen-3 (Local)</text>
+      <rect x="16" y="110" width="144" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="88" y="126" fill="#E2E8F0" text-anchor="middle">Human-in-the-Loop</text>
+      <rect x="168" y="110" width="84" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="210" y="126" fill="#E2E8F0" text-anchor="middle">n8n Hooks</text>
     </g>
-    <text x="16" y="156" fill="#7D7A72" font-family="'Segoe UI', sans-serif" font-size="11">Abstention · Schema Guardrails</text>
+    <text x="16" y="156" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">Abstention · Schema Guardrails</text>
   </g>
 
   <!-- Column 2 -->
   <g transform="translate(323, 70)">
-    <rect width="268" height="170" rx="10" fill="#13151A" stroke="#282B33"/>
-    <text x="16" y="28" fill="#D9A74A" font-family="Consolas, monospace" font-size="11" font-weight="700">02</text>
-    <text x="38" y="28" fill="#F6F3EC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Machine Learning &amp; Data</text>
+    <rect width="268" height="170" rx="10" fill="#0F1C33" stroke="#1E3A5F"/>
+    <text x="16" y="28" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">02</text>
+    <text x="38" y="28" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Machine Learning &amp; Data</text>
     <g font-family="Consolas, monospace" font-size="11">
-      <rect x="16" y="46" width="110" height="24" rx="5" fill="#1F1A10" stroke="#7A5E26"/><text x="71" y="62" fill="#F3C969" text-anchor="middle">Scikit-learn</text>
-      <rect x="134" y="46" width="118" height="24" rx="5" fill="#1F1A10" stroke="#7A5E26"/><text x="193" y="62" fill="#F3C969" text-anchor="middle">CatBoost / LSTM</text>
-      <rect x="16" y="78" width="74" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="53" y="94" fill="#E5DFD3" text-anchor="middle">Pandas</text>
-      <rect x="98" y="78" width="68" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="132" y="94" fill="#E5DFD3" text-anchor="middle">NumPy</text>
-      <rect x="174" y="78" width="78" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="213" y="94" fill="#E5DFD3" text-anchor="middle">SMOTE</text>
-      <rect x="16" y="110" width="112" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="72" y="126" fill="#E5DFD3" text-anchor="middle">Matplotlib</text>
-      <rect x="136" y="110" width="116" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="194" y="126" fill="#E5DFD3" text-anchor="middle">EDA / CRISP-DM</text>
+      <rect x="16" y="46" width="110" height="24" rx="5" fill="#0C2947" stroke="#0EA5E9"/><text x="71" y="62" fill="#BAE6FD" text-anchor="middle">Scikit-learn</text>
+      <rect x="134" y="46" width="118" height="24" rx="5" fill="#0C2947" stroke="#0EA5E9"/><text x="193" y="62" fill="#BAE6FD" text-anchor="middle">CatBoost / LSTM</text>
+      <rect x="16" y="78" width="74" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="53" y="94" fill="#E2E8F0" text-anchor="middle">Pandas</text>
+      <rect x="98" y="78" width="68" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="132" y="94" fill="#E2E8F0" text-anchor="middle">NumPy</text>
+      <rect x="174" y="78" width="78" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="213" y="94" fill="#E2E8F0" text-anchor="middle">SMOTE</text>
+      <rect x="16" y="110" width="112" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="72" y="126" fill="#E2E8F0" text-anchor="middle">Matplotlib</text>
+      <rect x="136" y="110" width="116" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="194" y="126" fill="#E2E8F0" text-anchor="middle">EDA / CRISP-DM</text>
     </g>
-    <text x="16" y="156" fill="#7D7A72" font-family="'Segoe UI', sans-serif" font-size="11">Leak-Free Validation · Modeling</text>
+    <text x="16" y="156" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">Leak-Free Validation · Modeling</text>
   </g>
 
   <!-- Column 3 -->
   <g transform="translate(610, 70)">
-    <rect width="268" height="170" rx="10" fill="#13151A" stroke="#282B33"/>
-    <text x="16" y="28" fill="#D9A74A" font-family="Consolas, monospace" font-size="11" font-weight="700">03</text>
-    <text x="38" y="28" fill="#F6F3EC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Backend &amp; Data Systems</text>
+    <rect width="268" height="170" rx="10" fill="#0F1C33" stroke="#1E3A5F"/>
+    <text x="16" y="28" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">03</text>
+    <text x="38" y="28" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Backend &amp; Data Systems</text>
     <g font-family="Consolas, monospace" font-size="11">
-      <rect x="16" y="46" width="84" height="24" rx="5" fill="#1F1A10" stroke="#7A5E26"/><text x="58" y="62" fill="#F3C969" text-anchor="middle">Python</text>
-      <rect x="108" y="46" width="144" height="24" rx="5" fill="#1F1A10" stroke="#7A5E26"/><text x="180" y="62" fill="#F3C969" text-anchor="middle">FastAPI + Pydantic</text>
-      <rect x="16" y="78" width="90" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="61" y="94" fill="#E5DFD3" text-anchor="middle">Django</text>
-      <rect x="114" y="78" width="138" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="183" y="94" fill="#E5DFD3" text-anchor="middle">SQL / PostgreSQL</text>
-      <rect x="16" y="110" width="112" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="72" y="126" fill="#E5DFD3" text-anchor="middle">REST APIs</text>
-      <rect x="136" y="110" width="116" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="194" y="126" fill="#E5DFD3" text-anchor="middle">MATLAB</text>
+      <rect x="16" y="46" width="84" height="24" rx="5" fill="#0C2947" stroke="#0EA5E9"/><text x="58" y="62" fill="#BAE6FD" text-anchor="middle">Python</text>
+      <rect x="108" y="46" width="144" height="24" rx="5" fill="#0C2947" stroke="#0EA5E9"/><text x="180" y="62" fill="#BAE6FD" text-anchor="middle">FastAPI + Pydantic</text>
+      <rect x="16" y="78" width="90" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="61" y="94" fill="#E2E8F0" text-anchor="middle">Django</text>
+      <rect x="114" y="78" width="138" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="183" y="94" fill="#E2E8F0" text-anchor="middle">SQL / PostgreSQL</text>
+      <rect x="16" y="110" width="112" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="72" y="126" fill="#E2E8F0" text-anchor="middle">REST APIs</text>
+      <rect x="136" y="110" width="116" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="194" y="126" fill="#E2E8F0" text-anchor="middle">MATLAB</text>
     </g>
-    <text x="16" y="156" fill="#7D7A72" font-family="'Segoe UI', sans-serif" font-size="11">Atomic Storage · RBAC · Clean APIs</text>
+    <text x="16" y="156" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">Atomic Storage · RBAC · Clean APIs</text>
   </g>
 
   <!-- Column 4 -->
   <g transform="translate(897, 70)">
-    <rect width="268" height="170" rx="10" fill="#13151A" stroke="#282B33"/>
-    <text x="16" y="28" fill="#2DD4BF" font-family="Consolas, monospace" font-size="11" font-weight="700">04</text>
-    <text x="38" y="28" fill="#F6F3EC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Deployment, BI &amp; Ops</text>
+    <rect width="268" height="170" rx="10" fill="#0F1C33" stroke="#0EA5E9"/>
+    <text x="16" y="28" fill="#BAE6FD" font-family="Consolas, monospace" font-size="11" font-weight="700">04</text>
+    <text x="38" y="28" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700">Deployment, BI &amp; Ops</text>
     <g font-family="Consolas, monospace" font-size="11">
-      <rect x="16" y="46" width="134" height="24" rx="5" fill="#0D2220" stroke="#1E6B63"/><text x="83" y="62" fill="#5EEAD4" text-anchor="middle">Docker Compose</text>
-      <rect x="158" y="46" width="94" height="24" rx="5" fill="#0D2220" stroke="#1E6B63"/><text x="205" y="62" fill="#5EEAD4" text-anchor="middle">Streamlit</text>
-      <rect x="16" y="78" width="118" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="75" y="94" fill="#E5DFD3" text-anchor="middle">Power BI / DAX</text>
-      <rect x="142" y="78" width="110" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="197" y="94" fill="#E5DFD3" text-anchor="middle">Git &amp; GitHub</text>
-      <rect x="16" y="110" width="94" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="63" y="126" fill="#E5DFD3" text-anchor="middle">unittest</text>
-      <rect x="118" y="110" width="134" height="24" rx="5" fill="#181A20" stroke="#2F323B"/><text x="185" y="126" fill="#E5DFD3" text-anchor="middle">Excel BI · Jira</text>
+      <rect x="16" y="46" width="134" height="24" rx="5" fill="#0B3354" stroke="#38BDF8"/><text x="83" y="62" fill="#E0F2FE" text-anchor="middle">Docker Compose</text>
+      <rect x="158" y="46" width="94" height="24" rx="5" fill="#0B3354" stroke="#38BDF8"/><text x="205" y="62" fill="#E0F2FE" text-anchor="middle">Streamlit</text>
+      <rect x="16" y="78" width="118" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="75" y="94" fill="#E2E8F0" text-anchor="middle">Power BI / DAX</text>
+      <rect x="142" y="78" width="110" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="197" y="94" fill="#E2E8F0" text-anchor="middle">Git &amp; GitHub</text>
+      <rect x="16" y="110" width="94" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="63" y="126" fill="#E2E8F0" text-anchor="middle">unittest</text>
+      <rect x="118" y="110" width="134" height="24" rx="5" fill="#14233C" stroke="#28466E"/><text x="185" y="126" fill="#E2E8F0" text-anchor="middle">Excel BI · Jira</text>
     </g>
-    <text x="16" y="156" fill="#7D7A72" font-family="'Segoe UI', sans-serif" font-size="11">Automated Tests · Executive BI</text>
+    <text x="16" y="156" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">Automated Tests · Executive BI</text>
   </g>
 </svg>

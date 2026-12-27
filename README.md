@@ -6,10 +6,7 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/haitam-sekkouri"><img src="./assets/btn-linkedin.svg" alt="LinkedIn — Haitam Sekkouri" height="34" /></a>&nbsp;
-<a href="mailto:haitam.sekkouri@centrale-casablanca.ma"><img src="./assets/btn-email.svg" alt="Email Haitam Sekkouri" height="34" /></a>&nbsp;
-<a href="https://github.com/HaitamSEKK/Helpflow-ai-customer"><img src="./assets/btn-flagship.svg" alt="Flagship Project — HelpFlow AI" height="34" /></a>&nbsp;
-<a href="https://www.centrale-casablanca.ma/"><img src="./assets/btn-school.svg" alt="École Centrale Casablanca" height="34" /></a>
+<a href="https://www.linkedin.com/in/haitam-sekkouri"><img src="./assets/btn-linkedin.svg" alt="LinkedIn — Haitam Sekkouri" height="30" /></a>&nbsp;<a href="mailto:haitam.sekkouri@centrale-casablanca.ma"><img src="./assets/btn-email.svg" alt="Email Haitam Sekkouri" height="30" /></a>&nbsp;<a href="https://github.com/HaitamSEKK/Helpflow-ai-customer"><img src="./assets/btn-flagship.svg" alt="Flagship Project — HelpFlow AI" height="30" /></a>&nbsp;<a href="https://www.centrale-casablanca.ma/"><img src="./assets/btn-school.svg" alt="École Centrale Casablanca" height="30" /></a>
 
 </div>
 

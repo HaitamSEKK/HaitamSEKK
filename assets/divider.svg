@@ -1,17 +1,16 @@
 <svg width="1200" height="24" viewBox="0 0 1200 24" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="gDiv" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#D9A74A" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#D9A74A" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#F3C969" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="#D9A74A" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#D9A74A" stop-opacity="0"/>
+    <linearGradient id="skyDiv" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="20" y1="12" x2="578" y2="12" stroke="url(#gDiv)" stroke-width="1.2"/>
-  <line x1="622" y1="12" x2="1180" y2="12" stroke="url(#gDiv)" stroke-width="1.2"/>
-  <!-- Minimalist 8-point Geometric Diamond Node -->
-  <polygon points="600,4 608,12 600,20 592,12" stroke="#F3C969" stroke-width="1.2" fill="#0A0B0E"/>
-  <rect x="596" y="8" width="8" height="8" stroke="#D9A74A" stroke-width="1" fill="none"/>
-  <circle cx="600" cy="12" r="1.8" fill="#F3C969"/>
+  <line x1="20" y1="12" x2="578" y2="12" stroke="url(#skyDiv)" stroke-width="1.3"/>
+  <line x1="622" y1="12" x2="1180" y2="12" stroke="url(#skyDiv)" stroke-width="1.3"/>
+  <polygon points="600,4 608,12 600,20 592,12" stroke="#7DD3FC" stroke-width="1.2" fill="#0B1324"/>
+  <rect x="596" y="8" width="8" height="8" stroke="#38BDF8" stroke-width="1" fill="none"/>
+  <circle cx="600" cy="12" r="1.8" fill="#BAE6FD"/>
 </svg>
