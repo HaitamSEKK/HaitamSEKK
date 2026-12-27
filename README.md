@@ -145,9 +145,11 @@
     <td width="50%" valign="top">
       <h4>Certifications</h4>
       <ul>
-        <li><b>Google Project Management</b> — Google <i>(2025)</i></li>
-        <li><b>Writing &amp; Publishing a Scientific Paper</b> — École Polytechnique <i>(2026)</i></li>
-        <li><b>Intermediate Excel: Data Modeling &amp; Dashboards</b> — Knowledge Accelerators <i>(2026)</i></li>
+        <li><b>Claude Academy: AI Fluency — Framework &amp; Foundations</b> — Anthropic <i>(Dec 2026)</i></li>
+        <li><b>AI For Everyone (L'IA pour tous)</b> — DeepLearning.AI <i>(Sep 2026)</i></li>
+        <li><b>Intermediate Excel: Data Modeling, Analysis &amp; Dashboards</b> — Knowledge Accelerators <i>(Sep 2026)</i></li>
+        <li><b>Writing &amp; Publishing a Scientific Paper</b> — École Polytechnique <i>(Jun 2026)</i></li>
+        <li><b>Google Project Management</b> — Google <i>(Dec 2025)</i></li>
       </ul>
     </td>
   </tr>
