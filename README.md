@@ -81,15 +81,15 @@ dossier:
       <code>Power BI</code> <code>DAX</code> <code>Power Query</code> <code>Star Schema</code> <code>CRISP-DM</code>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · CardioAI &amp; AQUA-SENS</h3>
+      <h3>04 · <a href="https://github.com/Adegal16/CODING-WEEK">CardioAI</a> &amp; AQUA-SENS</h3>
       <sub><code>APPLIED MACHINE LEARNING</code> · <code>CLINICAL &amp; IOT</code></sub>
       <br/><br/>
       Predictive modeling across healthcare decision support and embedded environmental monitoring.
       <ul>
-        <li><b>CardioAI (Coding Week):</b> EDA on 299 heart-failure records (68%/32% imbalance) and <b>leak-free preprocessing</b> (80/20 Train/Test split strictly prior to SMOTE).</li>
+        <li><b><a href="https://github.com/Adegal16/CODING-WEEK">CardioAI</a> (Coding Week · Contributor):</b> EDA on 299 heart-failure records (68%/32% imbalance) and <b>leak-free preprocessing</b> (80/20 Train/Test split strictly prior to SMOTE) in a team ML/SHAP clinical app.</li>
         <li><b>AQUA-SENS (Learning by Doing):</b> Autonomous water-quality monitoring robot (Raspberry Pi / Arduino) predicting potability with <b>CatBoost</b> and <b>LSTM</b>.</li>
       </ul>
-      <code>Pandas</code> <code>Scikit-learn</code> <code>SMOTE</code> <code>CatBoost</code> <code>LSTM</code> <code>Raspberry Pi</code>
+      <code>Pandas</code> <code>Scikit-learn</code> <code>SMOTE</code> <code>SHAP</code> <code>CatBoost</code> <code>LSTM</code> <code>Raspberry Pi</code>
     </td>
   </tr>
 </table>
