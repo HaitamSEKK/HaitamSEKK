@@ -6,10 +6,10 @@
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-HAITAM%20SEKKOURI-D9A74A?style=for-the-badge&labelColor=111317)](https://www.linkedin.com/in/haitam-sekkouri)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-E5DFD3?style=for-the-badge&labelColor=111317)](mailto:haitam.sekkouri@centrale-casablanca.ma)
-[![Flagship](https://img.shields.io/badge/FLAGSHIP-HELPFLOW%20AI-2DD4BF?style=for-the-badge&labelColor=111317)](https://github.com/HaitamSEKK/Helpflow-ai-customer)
-[![School](https://img.shields.io/badge/CENTRALE%20CASABLANCA-2ND%20YEAR-9A8F7A?style=for-the-badge&labelColor=111317)](https://www.centrale-casablanca.ma/)
+<a href="https://www.linkedin.com/in/haitam-sekkouri"><img src="./assets/btn-linkedin.svg" alt="LinkedIn — Haitam Sekkouri" height="34" /></a>&nbsp;
+<a href="mailto:haitam.sekkouri@centrale-casablanca.ma"><img src="./assets/btn-email.svg" alt="Email Haitam Sekkouri" height="34" /></a>&nbsp;
+<a href="https://github.com/HaitamSEKK/Helpflow-ai-customer"><img src="./assets/btn-flagship.svg" alt="Flagship Project — HelpFlow AI" height="34" /></a>&nbsp;
+<a href="https://www.centrale-casablanca.ma/"><img src="./assets/btn-school.svg" alt="École Centrale Casablanca" height="34" /></a>
 
 </div>
 
@@ -17,11 +17,13 @@
 
 ```yaml
 dossier:
-  engineer: "Haitam Sekkouri"
-  institution: "École Centrale Casablanca · General Engineering (CPGE PCSI/PSI)"
-  coordinates: "33.57° N, 7.59° W · Casablanca, Morocco"
-  domains: ["AI Engineering", "Grounded LLM Agents & RAG", "Applied ML", "Data & AI Consulting"]
-  thesis: "Reliable, explainable & containerized AI — bridging mathematical rigor, business framing, and production code."
+  engineer:    "Haitam Sekkouri"
+  institution: "École Centrale Casablanca · CPGE PCSI/PSI"
+  location:    "Casablanca, Morocco (33.57° N, 7.59° W)"
+  domains:
+    - "AI Engineering & Grounded LLM Agents (RAG, HITL)"
+    - "Applied Machine Learning & Leak-Free Pipelines"
+    - "Data & AI Consulting (Business Framing -> Prod)"
 ```
 
 <br/>
