@@ -59,8 +59,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · Morocco Education &amp; Socio-Economic BI</h3>
-      <sub><code>DATA ANALYTICS</code> · <code>CRISP-DM METHODOLOGY</code></sub>
+      <h3>03 · <a href="https://github.com/HaitamSEKK/morocco-education-powerbi-crispdm">Morocco Education &amp; Socio-Economic BI</a></h3>
+      <sub><code>DATA ANALYTICS</code> · <code>CRISP-DM · PBIP / TMDL</code></sub>
       <br/><br/>
       End-to-end public-sector analytics study on Morocco's education system and territorial/gender disparities.
       <ul>
@@ -68,7 +68,7 @@
         <li><b>Semantic Modeling:</b> Power Query ETL, star-schema data model, and <b>11 custom DAX measures</b>.</li>
         <li><b>Executive Delivery:</b> 5-page interactive Power BI dashboard covering access, equity, budget allocation, and graduate unemployment.</li>
       </ul>
-      <code>Power BI</code> <code>DAX</code> <code>Power Query</code> <code>Star Schema</code> <code>CRISP-DM</code>
+      <code>Power BI</code> <code>PBIP / TMDL</code> <code>DAX</code> <code>Power Query</code> <code>Star Schema</code> <code>CRISP-DM</code>
     </td>
     <td width="50%" valign="top">
       <h3>04 · <a href="https://github.com/Adegal16/CODING-WEEK">CardioAI</a> &amp; AQUA-SENS</h3>
